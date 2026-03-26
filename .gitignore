@@ -1,0 +1,17 @@
+# Build files
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.claude/
+.vscode/
+.idea/
+
+# Windows
+*.exe
